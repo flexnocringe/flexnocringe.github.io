@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Damian DKND</title>
+    <link>https://flexnocringe.github.io/posts/</link>
+    <description>Recent content in Posts on Damian DKND</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 04:50:10 +0200</lastBuildDate>
+    <atom:link href="https://flexnocringe.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Įrašas su paveiksliuku ir kodu</title>
+      <link>https://flexnocringe.github.io/posts/irasas-su-paveiksliuku/</link>
+      <pubDate>Sun, 13 Dec 2026 04:50:10 +0200</pubDate>
+      <guid>https://flexnocringe.github.io/posts/irasas-su-paveiksliuku/</guid>
+      <description>&lt;p&gt;Šiame įraše yra paveiksliukas ir kodo citata. Puslapis sugeneruotas su Hugo ir paviešintas GitHub Pages.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Skruzdėlė ir 404 klaida&#34; loading=&#34;lazy&#34; src=&#34;https://flexnocringe.github.io/images/skruzdele-404.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Komandos, kuriomis sugeneravau ir paviešinau šį tinklalapį:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-powershell&#34; data-lang=&#34;powershell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;hugo -t PaperMod
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd public
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Pirmas pavedimas&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git push origin main
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Damiano Namu Darbas ne draft</title>
+      <link>https://flexnocringe.github.io/posts/damiano-namu-darbas/</link>
+      <pubDate>Sun, 13 Dec 2026 04:11:22 +0200</pubDate>
+      <guid>https://flexnocringe.github.io/posts/damiano-namu-darbas/</guid>
+      <description>&lt;p&gt;Cia zodziu pirmam darbui puslapis is template, Yippie&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
