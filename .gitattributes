@@ -1,0 +1,2 @@
+# Store generated files byte-for-byte so CSS integrity hashes stay valid
+* -text
